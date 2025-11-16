@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linkedão - Sistema de Orientação de Carreiras</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-container">
+                    <h1 class="logo">Linkedão</h1>
+                    <div class="logo-accent"></div>
+                </div>
+                <p class="tagline">Orientando você para o futuro do trabalho</p>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="cadastro">
+                <span class="tab-text">Cadastrar Perfil</span>
+            </button>
+            <button class="tab-btn" data-tab="analise">
+                <span class="tab-text">Analisar Perfil</span>
+            </button>
+            <button class="tab-btn" data-tab="carreiras">
+                <span class="tab-text">Carreiras</span>
+            </button>
+            <button class="tab-btn" data-tab="perfis">
+                <span class="tab-text">Perfis</span>
+            </button>
+        </nav>
+
+        <!-- Tab Content: Cadastro -->
+        <div id="cadastro" class="tab-content active">
+            <div class="card">
+                <h2>Cadastrar Novo Perfil</h2>
+                <form id="formCadastro">
+                    <div class="form-group">
+                        <label for="nome">Nome *</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Avalie suas Competências (0-10)</label>
+                        <div class="competencias-grid" id="competenciasGrid">
+                            <!-- Competências serão carregadas via JavaScript -->
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="areasInteresse">Áreas de Interesse</label>
+                        <input type="text" id="areasInteresse" placeholder="Ex: Tecnologia, Design, Gestão (separadas por vírgula)">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Cadastrar Perfil</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Tab Content: Análise -->
+        <div id="analise" class="tab-content">
+            <div class="card">
+                <h2>Analisar Perfil</h2>
+                <div class="form-group">
+                    <label for="perfilSelect">Selecione um perfil:</label>
+                    <select id="perfilSelect" class="select-input">
+                        <option value="">Carregando perfis...</option>
+                    </select>
+                    <button id="btnAnalisar" class="btn btn-primary" style="margin-top: 15px;">Analisar Perfil</button>
+                </div>
+                
+                <div id="resultadoAnalise" class="resultado-container" style="display: none;">
+                    <!-- Resultados serão inseridos aqui -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab Content: Carreiras -->
+        <div id="carreiras" class="tab-content">
+            <div class="card">
+                <h2>Carreiras Disponíveis</h2>
+                <div id="carreirasList" class="carreiras-grid">
+                    <!-- Carreiras serão carregadas via JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab Content: Perfis -->
+        <div id="perfis" class="tab-content">
+            <div class="card">
+                <h2>Perfis Cadastrados</h2>
+                <div id="perfisList" class="perfis-list">
+                    <!-- Perfis serão carregados via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <p>Carregando...</p>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Linkedão. Orientando você para o futuro do trabalho.</p>
+            <p class="footer-subtitle">Desenvolvido para preparar profissionais para o futuro do trabalho</p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
+
