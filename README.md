@@ -1055,38 +1055,7 @@ pip install -r requirements.txt
 app.run(debug=True, host='0.0.0.0', port=5001)  # Use outra porta
 ```
 
----
-
-## 👥 Contribuições
-
-Este é um projeto acadêmico desenvolvido para demonstrar conceitos de:
-
-- ✅ Programação Orientada a Objetos
-- ✅ Estruturas de dados em Python
-- ✅ Algoritmos de recomendação
-- ✅ Interface de usuário (CLI e Web)
-- ✅ Integração com APIs externas
-- ✅ Arquitetura REST API
-
----
-
-## 📄 Licença
-
-Este projeto é desenvolvido para fins educacionais.
-
----
-
-## 🙏 Agradecimentos
-
-- **RapidAPI** pela API de busca de vagas do LinkedIn
-- **Flask** pela excelente framework web
-- Comunidade Python pela vasta documentação e recursos
-
----
-
 <div align="center">
-
-**Desenvolvido com ❤️ para preparar profissionais para o futuro do trabalho**
 
 [⬆ Voltar ao topo](#linkedão---sistema-de-orientação-de-carreiras)
 
